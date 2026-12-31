@@ -6,6 +6,11 @@
       "extensions": [
         "ms-vscode.live-server"
       ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "sketch.js"
+      ]
     }
   },
   "forwardPorts": [

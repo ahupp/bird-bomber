@@ -15,5 +15,7 @@
       "label": "Live Preview reload",
       "onAutoForward": "silent"
     }
-  }
+  },
+  "workbench.startupEditor": "none",
+  "workbench.editor.openSideBySideDirection": "right"
 }
