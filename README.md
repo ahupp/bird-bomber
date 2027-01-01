@@ -4,16 +4,12 @@
 
 1. Open this repository in VS Code or GitHub Codespaces. A new Codespace opens
    `sketch.js` automatically in the left editor.
-2. Install the recommended **Live Preview** extension by Microsoft
-   (`ms-vscode.live-server`). New Codespaces install it automatically. For an
-   existing Codespace, install it from Extensions or run **Codespaces: Rebuild
-   Container** to apply the updated container configuration.
-3. Live Preview starts automatically when the workspace opens. Codespaces is
+2. Live Preview starts automatically when the workspace opens. Codespaces is
    configured to open the game in a preview to the right of `sketch.js` when
    its port is detected.
    If VS Code asks about automatic tasks, choose **Allow**. After installing the
    extension in an already-open workspace, reload the editor once.
-4. Edit `sketch.js` and save. The preview reloads and the game restarts with your
+3. Edit `sketch.js` and save. The preview reloads and the game restarts with your
    changes.
 
 In Codespaces, **"This content is blocked"** can mean that GitHub's private-port
